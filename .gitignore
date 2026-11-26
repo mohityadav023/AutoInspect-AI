@@ -1,0 +1,9 @@
+venv/
+venv_model/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+runs/
+outputs/
+evaluation_dataset/
